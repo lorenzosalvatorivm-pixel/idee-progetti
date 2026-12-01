@@ -1,0 +1,33 @@
+# Homelab iniziale — Lenovo ThinkCentre M710q + Nextcloud
+
+Data: 1 dicembre 2026. Stato: candidato all'acquisto, non acquistato.
+
+## Cambio di direzione
+Questa proposta sostituisce la fase iniziale del [progetto NAS + Nextcloud](server-domestico-nextcloud-nas.md), che rimane come riferimento futuro. Niente NAS dedicato o RAID nella prima fase: obiettivo imparare Linux, container, reti e self-hosting con un mini PC economico.
+
+## Macchina da attenzionare
+[Lenovo ThinkCentre M710q Tiny — eBay, articolo 147641457859](https://www.ebay.it/itm/147641457859).
+Venditore professionale lenyngar, 100% feedback positivi (931), 5 disponibili e 38 venduti nella rilevazione della pagina. Prezzo 66,11 € + 16,97 € di spedizione dalla Spagna = 83,08 €, da riconfermare al checkout. Reso entro 30 giorni a carico del venditore. Durata della garanzia commerciale non esplicitata nella descrizione.
+CPU i5-6500T, 4 core/4 thread, 2,5–3,1 GHz, TDP 35 W; RAM 8 GB DDR4; SSD 128 GB; alimentatore 65 W; Gigabit Ethernet; formato 1 litro.
+[Lenovo PSREF ufficiale](https://psref.lenovo.com/syspool/Sys/PDF/ThinkCentre/ThinkCentre_M710_Tiny/ThinkCentre_M710_Tiny_Spec.pdf): massimo 32 GB, due SO-DIMM, DDR4-2400 con riduzione automatica a 2133 MT/s per i5-6500T; SATA 2,5 pollici e M.2 PCIe NVMe. Verificare cavo/supporto SATA, tipo SSD incluso e modello esatto. L'inserzione indica 8 GB come massimo, in contrasto con PSREF: chiedere conferma prima di acquistare RAM.
+
+## RAM
+Obiettivo eventuale 32 GB con 2 x 16 GB DDR4 SO-DIMM 260 pin, 1,2 V, non-ECC, unbuffered, JEDEC 2133/2400 (preferibilmente 2Rx8). Non DIMM desktop, DDR3 o DDR5. Modelli da cercare: Crucial CT2K16G4SFD824A, Kingston KVR24S17D8/16 (due moduli), Samsung M471A2K43BB1-CRC (due moduli), SK hynix HMA82GS6AFR8N-UH (due moduli).
+- [eBay SURPLUS24 kit usato 2x16 GB](https://www.ebay.it/itm/257638017400): 99,90 € rilevati, spedizione e disponibilità da riconfermare.
+- [Crucial kit 32 GB su Idealo](https://www.idealo.it/confronta-prezzi/5701447/crucial-32gb-kit-so-dimm-ddr4-2400-cl17-ct2k16g4sfd824a.html): 229,99 € rilevati.
+- [eBay ricerca kit SO-DIMM 32 GB](https://www.ebay.it/sch/i.html?_nkw=32gb+2x16+ddr4+2400+sodimm).
+- [Kingston scheda tecnica prodotto](https://www.kingston.com/it/memory/search/discontinuedmodels?partid=KVR24S17D8%2F16).
+Prezzi non garantiti. PC + kit usato = 182,98 € prima della spedizione RAM. Evitare kit nuovi costosi: partire con 8 GB, passare a 16 se necessario, 32 per più VM. Verificare se gli 8 GB sono 1x8 o 2x4. Confrontare anche mini PC più recenti già con 32 GB.
+
+## Architettura e roadmap
+1. Test hardware, SMART SSD, Memtest86+, temperature, BIOS senza password e aggiornamenti disponibili.
+2. Installare Debian stable o Ubuntu Server LTS direttamente; Docker Engine e Nextcloud AIO ufficiale. Nessuna licenza obbligatoria. Proxmox come alternativa didattica, con VM Linux per Docker, preferibilmente dopo upgrade RAM.
+3. Nextcloud per file, sincronizzazione, foto e calendari. 8 GB sufficienti per uso domestico leggero; 16 GB utili per Office, servizi aggiuntivi; 32 GB per più VM. CPU a quattro thread limita carichi simultanei, indicizzazione e transcodifica. Non promettere prestazioni per molti utenti.
+4. SSD 128 GB per test; aggiungere SSD 1 TB per dati reali, verificando interfaccia e spazio disponibile. Backup separato e versionato, test ripristino; non esporre dati importanti senza backup.
+5. Accesso inizialmente LAN; poi VPN o HTTPS configurato correttamente, autenticazione a due fattori, aggiornamenti, verifica CGNAT e upload. Non esporre interfacce amministrative.
+6. Aggiungere gradualmente Pi-hole, Home Assistant, Vaultwarden, Paperless-ngx; Immich e Jellyfin solo dopo verifica risorse.
+7. NAS rinviato: eventuale macchina separata in futuro, non necessario per iniziare.
+
+## Decisione
+Acquisto candidato valido a 83,08 € se confermate condizioni e dotazione. Prima usare RAM e SSD inclusi, poi misurare risorse e decidere upgrade. Nessun acquisto effettuato.
+Riferimenti: [Nextcloud AIO](https://github.com/nextcloud/all-in-one), [Nextcloud documentazione](https://docs.nextcloud.com/), [Proxmox](https://www.proxmox.com/).

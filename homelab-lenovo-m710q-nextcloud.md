@@ -65,3 +65,37 @@ Condizioni dichiarate: usato in perfetto stato di funzionamento, possibili lievi
 | Consegna | Senza cavo di alimentazione |
 
 Nello screenshot risultano 4 venduti e 7 disponibili; disponibilità soggetta a variazione. Prezzo, spedizione e garanzia non visibili. Disposizione RAM e salute SMART dell'SSD non dichiarate. Verificare anche supporti e cavi per dischi aggiuntivi. La potenza nominale dell'alimentatore non rappresenta il consumo effettivo: misurarlo alla presa prima di stimare i costi 24/7. Resta candidato per l'homelab con Nextcloud, Docker e Proxmox; soglia obiettivo 80–110 € spedito, eventuale espansione RAM a 32–64 GB da verificare in base alla compatibilità. NAS rinviato.
+
+## Alternativa da attenzionare — HP EliteDesk 800 G5 Tower i5
+Fonte: screenshot eBay del 1 dicembre 2026. Titolo: "*3 anni di garanzia* HP EliteDesk 800 G5 TWR i5 9 generazione 16 ...". Prezzo, venditore e URL diretto non visibili; da acquisire.
+- CPU Intel Core i5 di nona generazione; modello esatto non dichiarato (presumibilmente sei core/sei thread).
+- RAM 16 GB DDR4 e SSD apparentemente 240 GB (titolo parzialmente coperto).
+- Piattaforma Tower Q370, quattro DIMM, capacità massima indicativa 128 GB, due M.2 e due vani 3,5 pollici secondo le specifiche già raccolte per la famiglia G5; verificare configurazione.
+- Garanzia triennale dichiarata nel titolo; verificare condizioni.
+- Ottimo per Nextcloud, Docker e Proxmox; soglia obiettivo 120–150 € spedito, 150–180 € ancora interessante; confrontare con G5 i7/32 GB a 222,89 €.
+- Nessun NAS necessario nella fase iniziale.
+
+## Classifica tecnica e registro delle alternative (1 dicembre 2026)
+Ordine orientativo per capacità di elaborazione, RAM inclusa, espandibilità e idoneità a homelab con Nextcloud e più servizi; non è una graduatoria di benchmark né di convenienza certa. Prezzi storici della discussione, non riconfermati. Per offerte con prezzo o modello incompleto, posizione provvisoria.
+
+| Posizione indicativa | Configurazione valutata | Prezzo discusso | Nota |
+|---|---|---|---|
+| 1 | HP EliteDesk 800 G5 Tower i7-9700, 32 GB, SSD 240 GB | 222,89 € spedito | Migliore configurazione completa; [progetto originale](server-domestico-nextcloud-nas.md), URL annuncio mancante |
+| 2 | Dell OptiPlex 7070 i7-9700, 32 GB, SSD 2 TB | 450 € | Costoso; formato da verificare |
+| 3 | Lenovo ThinkStation presumibile P330 Tower i7-9700, 8 GB, SSD 240 GB | 309,99 € | Poco conveniente; modello esatto da confermare |
+| 4 | HP Tower eXtremeBit i7-9700, 8 GB, SSD 512 GB | 309,99 € | Costoso; modello da confermare |
+| 5 | Dell OptiPlex 3070 MT i7-9700, 8 GB, SSD 256 GB | 230 € | Alternativa, RAM da espandere |
+| 6 | Dell Precision 3630 i7-8700, 32 GB, SSD 512 GB | 409,77 € | Risultava esaurito; prezzo alto |
+| 7 | HP EliteDesk 800 G5 Tower i5 9a gen, 16 GB | N.D. | Nuovo candidato; garanzia 3 anni dichiarata |
+| 8 | Lenovo ThinkStation P310 i7-6700, 8 GB, SSD 256 GB | N.D. | Interessante a 80–110 € |
+| 9 | Macchina non identificata i7 6a gen, 16 GB, disco 250 GB | 295,14 € | Sconsigliata; CPU e tipo disco da confermare |
+| 10 | Lenovo M710q i5-6500T, 8 GB, SSD 128 GB | 83,08 € spedito | Miglior ingresso economico |
+| 11 | Lenovo M73 SFF i5 4a gen, 8 GB, SSD 256 GB | 155 € | Poco conveniente |
+
+Le altre offerte HP G5 i7 con 8/16/32 GB e SSD diversi discusse in chat non costituiscono nuovi modelli; prezzi da circa 379 € in su o disponibilità non confermata, quindi inferiori per convenienza al G5 i7 originale.
+
+### Modelli suggeriti per ulteriori ricerche (non offerte selezionate)
+Lenovo M720q i5-8500T, M920q i5-8500T/i7-8700T, M90q Gen 1 i5-10500T; HP EliteDesk 800 G4 Mini i5-8500T, 800 G5 Mini i5-9500T/i7-9700T; Dell OptiPlex 7060/7070 Micro. I mini con sei core o più sono particolarmente interessanti per consumi e virtualizzazione; cercare 16–32 GB già inclusi. Altri Tower suggeriti: HP 800 G4/G6, Dell 7060/7070 MT, Precision 3640, Lenovo M910t/M920t/M720t. Non graduati come offerte in assenza di prezzo e configurazione completi.
+
+### Decisione d'acquisto
+Per iniziare al minimo costo: M710q a 83,08 €, senza upgrade immediato. Per 32 GB e più VM: HP G5 i7 a 222,89 € se ancora disponibile. Il G5 i5 con garanzia triennale può essere il miglior compromesso se costa circa 150 €; P310 interessante intorno a 100 €. Consumi effettivi da misurare, prezzi e garanzie da verificare. Classifica tecnica distinta dalla convenienza economica.

@@ -43,3 +43,25 @@ Riferimenti: [Nextcloud AIO](https://github.com/nextcloud/all-in-one), [Nextclou
 - Soglie indicative di convenienza, spedizione inclusa: sotto 80 € eccellente, 80–110 € ottimo, 110–140 € buono, 140–160 € accettabile, oltre 160 € meno interessante. Intorno a 100 € è un'alternativa concreta al M710q da 83,08 €.
 - Prezzo effettivo, disponibilità, spedizione e garanzia non verificati: la pagina eBay non è risultata accessibile e il prezzo non compare nello screenshot. Nessun acquisto effettuato.
 - Il progetto resta un homelab iniziale, senza NAS dedicato; i vani aggiuntivi rappresentano soltanto una possibilità futura.
+
+## Specifiche dichiarate dal venditore — P310 (30AT)
+Fonte: descrizione dell'inserzione [eBay 298623076783](https://www.ebay.it/itm/298623076783), screenshot fornito il 1 dicembre 2026.
+
+Condizioni dichiarate: usato in perfetto stato di funzionamento, possibili lievi segni di utilizzo.
+
+| Voce | Specifica |
+|---|---|
+| Produttore e modello | Lenovo ThinkStation P310 |
+| Codice macchina | 30AT |
+| Formato e colore | Desktop Tower, nero |
+| Dimensioni (L × A × P) | 175 × 376 × 395 mm |
+| Peso | 7,75 kg |
+| CPU | Intel Core i7-6700, 3,4 GHz |
+| RAM | 8 GB DDR4 |
+| Archiviazione | 1 × SSD SATA 256 GB |
+| Interfaccia dischi | SATA |
+| Grafica | Intel HD Graphics integrata |
+| Alimentatore | 400 W nominali |
+| Consegna | Senza cavo di alimentazione |
+
+Nello screenshot risultano 4 venduti e 7 disponibili; disponibilità soggetta a variazione. Prezzo, spedizione e garanzia non visibili. Disposizione RAM e salute SMART dell'SSD non dichiarate. Verificare anche supporti e cavi per dischi aggiuntivi. La potenza nominale dell'alimentatore non rappresenta il consumo effettivo: misurarlo alla presa prima di stimare i costi 24/7. Resta candidato per l'homelab con Nextcloud, Docker e Proxmox; soglia obiettivo 80–110 € spedito, eventuale espansione RAM a 32–64 GB da verificare in base alla compatibilità. NAS rinviato.

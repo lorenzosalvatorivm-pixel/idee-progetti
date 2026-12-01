@@ -31,3 +31,15 @@ Prezzi non garantiti. PC + kit usato = 182,98 € prima della spedizione RAM. Ev
 ## Decisione
 Acquisto candidato valido a 83,08 € se confermate condizioni e dotazione. Prima usare RAM e SSD inclusi, poi misurare risorse e decidere upgrade. Nessun acquisto effettuato.
 Riferimenti: [Nextcloud AIO](https://github.com/nextcloud/all-in-one), [Nextcloud documentazione](https://docs.nextcloud.com/), [Proxmox](https://www.proxmox.com/).
+
+
+## Alternativa da attenzionare — Lenovo ThinkStation P310 Tower
+- [Inserzione eBay 298623076783](https://www.ebay.it/itm/298623076783).
+- Configurazione riportata nello screenshot: Intel Core i7-6700, 3,4 GHz, 8 GB RAM, SSD 256 GB, masterizzatore DVD, formato Tower.
+- Venditore pcline24, 99,9% feedback positivi su 224.073 feedback nello screenshot.
+- CPU 4 core / 8 thread, turbo 4,0 GHz, TDP 65 W. RAM DDR4 desktop fino a 64 GB su quattro slot secondo le specifiche del modello; verificare codice macchina e moduli supportati. Con i7 utilizzare memoria non-ECC compatibile.
+- Maggiore espandibilità rispetto al M710q: due vani interni da 3,5" e possibilità di adattatori nei vani ottici; verificare supporti, cablaggi e porte effettivamente disponibili. Eventuale NVMe tramite adattatore PCIe, verificando supporto di avvio.
+- Adatto a Nextcloud, Docker e Proxmox; partire con 8 GB e valutare 16–32 GB per servizi simultanei. Più ingombrante e potenzialmente più energivoro del Tiny; misurare consumi alla presa.
+- Soglie indicative di convenienza, spedizione inclusa: sotto 80 € eccellente, 80–110 € ottimo, 110–140 € buono, 140–160 € accettabile, oltre 160 € meno interessante. Intorno a 100 € è un'alternativa concreta al M710q da 83,08 €.
+- Prezzo effettivo, disponibilità, spedizione e garanzia non verificati: la pagina eBay non è risultata accessibile e il prezzo non compare nello screenshot. Nessun acquisto effettuato.
+- Il progetto resta un homelab iniziale, senza NAS dedicato; i vani aggiuntivi rappresentano soltanto una possibilità futura.
